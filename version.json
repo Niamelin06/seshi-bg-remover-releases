@@ -1,5 +1,6 @@
 {
   "latest_version": "1.0.0",
-  "notes": "Rilis awal aplikasi Seshi BG Remover.",
-  "download_url": ""
+  "notes": "Pembaruan 1.0.0",
+  "download_url": "https://github.com/Niamelin06/seshi-bg-remover-releases/releases/download/v1.0.0/SeshiBGRemover_Setup_1.0.0.exe",
+  "sha256": "3e810a50f244df9c0aeb3709e05601df35e2bd5b0b5ad0c0c4206e19d211fe78"
 }
